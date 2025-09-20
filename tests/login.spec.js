@@ -21,6 +21,10 @@ test.only('Login to KlikToko Admin', async ({ page }) => {
 
     // assertion setelah login (contoh cek URL mengarah ke dashboard)
     await expect(page).toHaveURL('https://adminkliktoko.my.id/');
+
+    await page.waitForTimeout(5000);
+
+
 });
 
 
