@@ -9,6 +9,12 @@
   "license": "ISC",
   "devDependencies": {
     "@playwright/test": "^1.55.0",
-    "@types/node": "^24.5.2"
+    "@types/node": "^24.5.2",
+    "allure": "^3.0.0-beta.18",
+    "allure-playwright": "^3.4.1",
+    "commandline": "^0.0.2"
+  },
+  "dependencies": {
+    "mammoth": "^1.11.0"
   }
 }

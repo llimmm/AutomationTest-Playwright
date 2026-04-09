@@ -1,0 +1,12 @@
+First selector failed, trying alternative selectors...
+New Entry clicked successfully with text selector
+Product category [IZZI] IZZI Body Mist selected successfully
+CK Editor not found for description, trying regular textarea...
+Failed to fill description field
+CK Editor not found for description_json, trying regular textarea...
+Failed to fill description_json field
+Error setting switch Show Product: locator.count: Target page, context or browser has been closed
+Error setting switch Show Try in Us: locator.count: Target page, context or browser has been closed
+Error setting switch Active: locator.count: Target page, context or browser has been closed
+Error setting switch Content: locator.count: Target page, context or browser has been closed
+Error setting switch Notes: locator.count: Target page, context or browser has been closed

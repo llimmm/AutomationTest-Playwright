@@ -1,0 +1,435 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e2]:
+  - generic [ref=e3]:
+    - link "Skip to content" [ref=e4] [cursor=pointer]:
+      - /url: "#main-content"
+    - generic [ref=e5]:
+      - navigation [ref=e6]:
+        - generic [ref=e8]:
+          - img "Application logo" [ref=e9]
+          - generic [ref=e10]: Strapi DashboardWorkplace
+        - separator [ref=e11]
+        - list [ref=e12]:
+          - listitem [ref=e13]:
+            - link "Home" [ref=e15] [cursor=pointer]:
+              - /url: /admin
+              - img [ref=e16]
+              - generic [ref=e18]: Home
+          - listitem [ref=e19]:
+            - link "Content Manager" [ref=e21] [cursor=pointer]:
+              - /url: /admin/content-manager
+              - img [ref=e22]
+              - generic [ref=e24]: Content Manager
+          - listitem [ref=e25]:
+            - link "Media Library" [ref=e27] [cursor=pointer]:
+              - /url: /admin/plugins/upload
+              - img [ref=e28]
+              - generic [ref=e30]: Media Library
+          - listitem [ref=e31]:
+            - link "Content-Type Builder" [ref=e33] [cursor=pointer]:
+              - /url: /admin/plugins/content-type-builder
+              - img [ref=e34]
+              - generic [ref=e36]: Content-Type Builder
+          - listitem [ref=e37]:
+            - link "SEO" [ref=e39] [cursor=pointer]:
+              - /url: /admin/seo
+              - img [ref=e40]
+              - generic [ref=e42]: SEO
+          - listitem [ref=e43]:
+            - link "Marketplace" [ref=e45] [cursor=pointer]:
+              - /url: /admin/marketplace
+              - img [ref=e46]
+              - generic [ref=e48]: Marketplace
+          - listitem [ref=e49]:
+            - link "Settings" [ref=e51] [cursor=pointer]:
+              - /url: /admin/settings
+              - img [ref=e52]
+              - generic [ref=e54]: Settings
+              - generic "1" [ref=e55]:
+                - generic [ref=e56]: "1"
+        - button "R Rectmedia" [ref=e58] [cursor=pointer]:
+          - generic [ref=e59]:
+            - generic [ref=e61]: R
+            - generic [ref=e62]: Rectmedia
+      - generic [ref=e64]:
+        - navigation "Content Manager" [ref=e65]:
+          - heading "Content Manager" [level=2] [ref=e67]
+          - separator [ref=e68]
+          - generic [ref=e70]:
+            - img [ref=e71]
+            - textbox "Search" [ref=e73]:
+              - /placeholder: Search for a content type
+            - img [ref=e75] [cursor=pointer]
+          - list [ref=e78]:
+            - listitem [ref=e79]:
+              - generic [ref=e80]:
+                - generic [ref=e84]: Collection Types
+                - list [ref=e85]:
+                  - listitem [ref=e86]:
+                    - link "Answer" [ref=e87] [cursor=pointer]:
+                      - /url: /admin/content-manager/collection-types/api::answer.answer?page=1&pageSize=10&sort=code%3AASC
+                      - generic [ref=e90]: Answer
+                  - listitem [ref=e91]:
+                    - link "Article" [ref=e92] [cursor=pointer]:
+                      - /url: /admin/content-manager/collection-types/api::article.article?page=1&pageSize=10&sort=title%3AASC
+                      - generic [ref=e95]: Article
+                  - listitem [ref=e96]:
+                    - link "Article Category" [ref=e97] [cursor=pointer]:
+                      - /url: /admin/content-manager/collection-types/api::article-category.article-category?page=1&pageSize=10&sort=name%3AASC
+                      - generic [ref=e100]: Article Category
+                  - listitem [ref=e101]:
+                    - link "Brand" [ref=e102] [cursor=pointer]:
+                      - /url: /admin/content-manager/collection-types/api::brand.brand?page=1&pageSize=10&sort=name%3AASC
+                      - generic [ref=e105]: Brand
+                  - listitem [ref=e106]:
+                    - link "Email Template" [ref=e107] [cursor=pointer]:
+                      - /url: /admin/content-manager/collection-types/api::email-template.email-template?page=1&pageSize=10&sort=name%3AASC
+                      - generic [ref=e110]: Email Template
+                  - listitem [ref=e111]:
+                    - link "FAQ" [ref=e112] [cursor=pointer]:
+                      - /url: /admin/content-manager/collection-types/api::faq.faq?page=1&pageSize=10&sort=order%3AASC
+                      - generic [ref=e115]: FAQ
+                  - listitem [ref=e116]:
+                    - link "FAQ Category" [ref=e117] [cursor=pointer]:
+                      - /url: /admin/content-manager/collection-types/api::faq-category.faq-category?page=1&pageSize=10&sort=name%3AASC
+                      - generic [ref=e120]: FAQ Category
+                  - listitem [ref=e121]:
+                    - link "Find Us" [ref=e122] [cursor=pointer]:
+                      - /url: /admin/content-manager/collection-types/api::find-us.find-us?page=1&pageSize=10&sort=title%3AASC
+                      - generic [ref=e125]: Find Us
+                  - listitem [ref=e126]:
+                    - link "Gallery" [ref=e127] [cursor=pointer]:
+                      - /url: /admin/content-manager/collection-types/api::gallery.gallery?page=1&pageSize=10&sort=title%3AASC
+                      - generic [ref=e130]: Gallery
+                  - listitem [ref=e131]:
+                    - link "Ingredient" [ref=e132] [cursor=pointer]:
+                      - /url: /admin/content-manager/collection-types/api::ingredient.ingredient?page=1&pageSize=10&sort=name%3AASC
+                      - generic [ref=e135]: Ingredient
+                  - listitem [ref=e136]:
+                    - link "Ingredient Footer" [ref=e137] [cursor=pointer]:
+                      - /url: /admin/content-manager/collection-types/api::ingredient-footer.ingredient-footer?page=1&pageSize=10&sort=title%3AASC
+                      - generic [ref=e140]: Ingredient Footer
+                  - listitem [ref=e141]:
+                    - link "Menu Item" [ref=e142] [cursor=pointer]:
+                      - /url: /admin/content-manager/collection-types/api::menu-item.menu-item?page=1&pageSize=10&sort=label%3AASC
+                      - generic [ref=e145]: Menu Item
+                  - listitem [ref=e146]:
+                    - link "OTP" [ref=e147] [cursor=pointer]:
+                      - /url: /admin/content-manager/collection-types/api::otp.otp?page=1&pageSize=10&sort=whatsapp_number%3AASC
+                      - generic [ref=e150]: OTP
+                  - listitem [ref=e151]:
+                    - link "Product" [ref=e152] [cursor=pointer]:
+                      - /url: /admin/content-manager/collection-types/api::product.product?page=1&pageSize=10&sort=name%3AASC
+                      - generic [ref=e155]: Product
+                  - listitem [ref=e156]:
+                    - link "Product Category" [ref=e157] [cursor=pointer]:
+                      - /url: /admin/content-manager/collection-types/api::product-category.product-category?page=1&pageSize=10&sort=name%3AASC
+                      - generic [ref=e160]: Product Category
+                  - listitem [ref=e161]:
+                    - link "Product Group" [ref=e162] [cursor=pointer]:
+                      - /url: /admin/content-manager/collection-types/api::product-group.product-group?page=1&pageSize=10&sort=name%3AASC
+                      - generic [ref=e165]: Product Group
+                  - listitem [ref=e166]:
+                    - link "Product Recommendation" [ref=e167] [cursor=pointer]:
+                      - /url: /admin/content-manager/collection-types/api::product-recommendation.product-recommendation?page=1&pageSize=10&sort=title%3AASC
+                      - generic [ref=e170]: Product Recommendation
+                  - listitem [ref=e171]:
+                    - link "Product Review" [ref=e172] [cursor=pointer]:
+                      - /url: /admin/content-manager/collection-types/api::product-review.product-review?page=1&pageSize=10&sort=username%3AASC
+                      - generic [ref=e175]: Product Review
+                  - listitem [ref=e176]:
+                    - link "Profile" [ref=e177] [cursor=pointer]:
+                      - /url: /admin/content-manager/collection-types/api::profile.profile?page=1&pageSize=10&sort=title%3AASC
+                      - generic [ref=e180]: Profile
+                  - listitem [ref=e181]:
+                    - link "Question" [ref=e182] [cursor=pointer]:
+                      - /url: /admin/content-manager/collection-types/api::question.question?page=1&pageSize=10&sort=order%3AASC
+                      - generic [ref=e185]: Question
+                  - listitem [ref=e186]:
+                    - link "Questionnaire" [ref=e187] [cursor=pointer]:
+                      - /url: /admin/content-manager/collection-types/api::questionnaire.questionnaire?page=1&pageSize=10&sort=title%3AASC
+                      - generic [ref=e190]: Questionnaire
+                  - listitem [ref=e191]:
+                    - link "SEO Page" [ref=e192] [cursor=pointer]:
+                      - /url: /admin/content-manager/collection-types/api::seo-page.seo-page?page=1&pageSize=10&sort=name%3AASC
+                      - generic [ref=e195]: SEO Page
+                  - listitem [ref=e196]:
+                    - link "Slider" [ref=e197] [cursor=pointer]:
+                      - /url: /admin/content-manager/collection-types/api::slider.slider?page=1&pageSize=10&sort=title%3AASC
+                      - generic [ref=e200]: Slider
+                  - listitem [ref=e201]:
+                    - link "Social Platform" [ref=e202] [cursor=pointer]:
+                      - /url: /admin/content-manager/collection-types/api::social-platform.social-platform?page=1&pageSize=10&sort=name%3AASC
+                      - generic [ref=e205]: Social Platform
+                  - listitem [ref=e206]:
+                    - link "Tiktok" [ref=e207] [cursor=pointer]:
+                      - /url: /admin/content-manager/collection-types/api::tiktok.tiktok?page=1&pageSize=10&sort=title%3AASC
+                      - generic [ref=e210]: Tiktok
+                  - listitem [ref=e211]:
+                    - link "Try Us" [ref=e212] [cursor=pointer]:
+                      - /url: /admin/content-manager/collection-types/api::try-us.try-us?page=1&pageSize=10&sort=full_name%3AASC
+                      - generic [ref=e215]: Try Us
+                  - listitem [ref=e216]:
+                    - link "User" [ref=e217] [cursor=pointer]:
+                      - /url: /admin/content-manager/collection-types/plugin::users-permissions.user?page=1&pageSize=10&sort=name%3AASC
+                      - generic [ref=e220]: User
+                  - listitem [ref=e221]:
+                    - link "Zodiac" [ref=e222] [cursor=pointer]:
+                      - /url: /admin/content-manager/collection-types/api::zodiac.zodiac?page=1&pageSize=10&sort=name%3AASC
+                      - generic [ref=e225]: Zodiac
+                  - listitem [ref=e226]:
+                    - link "Zodiac Category" [ref=e227] [cursor=pointer]:
+                      - /url: /admin/content-manager/collection-types/api::zodiac-category.zodiac-category?page=1&pageSize=10&sort=name%3AASC
+                      - generic [ref=e230]: Zodiac Category
+            - listitem [ref=e231]:
+              - generic [ref=e232]:
+                - generic [ref=e236]: Single Types
+                - list
+        - main [ref=e238]:
+          - generic [ref=e239]:
+            - generic [ref=e240]:
+              - link "Back" [ref=e241] [cursor=pointer]:
+                - /url: /admin/content-manager/collection-types/api::product.product?page=1&pageSize=10&sort=name%3AASC
+                - img [ref=e242]
+                - generic [ref=e244]: Back
+              - generic [ref=e245]:
+                - heading "Create an entry" [level=1] [ref=e246]
+                - button "More actions" [ref=e248] [cursor=pointer]:
+                  - generic [ref=e249]:
+                    - img [ref=e250]
+                    - generic [ref=e252]: More actions
+              - status "draft" [ref=e254]: Draft
+            - generic [ref=e255]:
+              - tablist "Document status" [ref=e256]:
+                - tab "draft" [selected] [ref=e257] [cursor=pointer]: draft
+                - tab "published" [disabled] [ref=e259]: published
+              - generic [ref=e261]:
+                - tabpanel "draft" [ref=e263]:
+                  - generic [ref=e266]:
+                    - generic [ref=e267]:
+                      - generic [ref=e269]:
+                        - generic [ref=e270]:
+                          - text: Name
+                          - generic [ref=e271]: "*"
+                        - textbox "Name" [ref=e273]:
+                          - /placeholder: ""
+                          - text: Test Product Automation
+                      - generic [ref=e275]:
+                        - generic [ref=e276]:
+                          - text: Slug
+                          - generic [ref=e277]: "*"
+                        - generic [ref=e278]:
+                          - textbox "Slug" [ref=e279]:
+                            - /placeholder: ""
+                            - text: test-product-automation
+                          - button "Regenerate" [ref=e282]:
+                            - img [ref=e283]
+                            - generic [ref=e285]: Regenerate
+                    - generic [ref=e286]:
+                      - generic [ref=e288]:
+                        - generic [ref=e289]: Short Description
+                        - textbox "Short Description" [ref=e291]:
+                          - /placeholder: ""
+                          - text: This is a test product created by automation
+                      - generic [ref=e293]:
+                        - generic [ref=e295]:
+                          - generic [ref=e296]: Product Category (1)
+                          - generic [ref=e297]:
+                            - combobox "Product Category (1)" [ref=e299]
+                            - button [ref=e301]:
+                              - img [ref=e302]
+                        - generic [ref=e304]:
+                          - generic [ref=e305]: Press spacebar to grab and re-order
+                          - list [ref=e308]:
+                            - listitem [ref=e309]:
+                              - generic [ref=e310]:
+                                - generic [ref=e312]:
+                                  - button "[IZZI] IZZI Body Mist" [ref=e314] [cursor=pointer]:
+                                    - generic [ref=e315]: "[IZZI] IZZI Body Mist"
+                                  - status "published" [ref=e316]: Published
+                                - button "Remove" [ref=e318] [cursor=pointer]:
+                                  - img [ref=e319]
+                                  - generic [ref=e321]: Remove
+                    - generic [ref=e325]:
+                      - generic [ref=e326]: Description
+                      - generic [ref=e327]: To reorder blocks, press Command or Control along with Shift and the Up or Down arrow keys
+                      - generic [ref=e329]:
+                        - toolbar [ref=e330]:
+                          - combobox "Description" [ref=e332]:
+                            - generic [ref=e333]:
+                              - img [ref=e335]
+                              - generic [ref=e338]: Text
+                            - img [ref=e341]
+                          - separator [ref=e343]
+                          - group [ref=e344]:
+                            - button "Bold" [ref=e346] [cursor=pointer]:
+                              - img [ref=e347]
+                            - button "Italic" [ref=e350] [cursor=pointer]:
+                              - img [ref=e351]
+                            - button "Underline" [ref=e354] [cursor=pointer]:
+                              - img [ref=e355]
+                            - button "Strikethrough" [ref=e358] [cursor=pointer]:
+                              - img [ref=e359]
+                            - button "Inline code" [ref=e362] [cursor=pointer]:
+                              - img [ref=e363]
+                            - button "Link" [ref=e366] [cursor=pointer]:
+                              - img [ref=e367]
+                            - generic [ref=e370]:
+                              - separator [ref=e371]
+                              - group [ref=e372]:
+                                - radio "Bulleted list" [ref=e373] [cursor=pointer]:
+                                  - img [ref=e374]
+                                - radio "Numbered list" [ref=e376] [cursor=pointer]:
+                                  - img [ref=e377]
+                        - separator [ref=e379]
+                        - textbox [active] [ref=e381]:
+                          - paragraph [ref=e384]:
+                            - generic [ref=e386]: This is a detailed description for the test product created by automation testing.Bold Text
+                          - paragraph [ref=e389]:
+                            - generic [ref=e391]: Italic Text
+                          - paragraph [ref=e394]:
+                            - generic [ref=e396]: Underline Text
+                          - paragraph [ref=e399]:
+                            - generic [ref=e401]: Strikethrough
+                        - button "Expand" [ref=e402] [cursor=pointer]:
+                          - img [ref=e403]
+                          - generic [ref=e405]: Expand
+                    - generic [ref=e409]:
+                      - generic [ref=e410]: Description (Product Review)
+                      - generic [ref=e411]:
+                        - generic [ref=e412]:
+                          - combobox "Headings" [ref=e414] [cursor=pointer]:
+                            - generic [ref=e418]: Headings
+                            - img [ref=e421]
+                          - generic [ref=e423]:
+                            - button "More" [ref=e425] [cursor=pointer]:
+                              - img [ref=e426]
+                              - generic [ref=e428]: More
+                            - button "Preview mode" [ref=e429] [cursor=pointer]:
+                              - generic [ref=e430]: Preview mode
+                        - generic "Editor" [ref=e437]
+                        - button "Expand" [ref=e441] [cursor=pointer]:
+                          - generic [ref=e442]:
+                            - generic [ref=e443]: Expand
+                            - img [ref=e444]
+                    - generic [ref=e446]:
+                      - generic [ref=e449]:
+                        - generic [ref=e450]: Image Gallery
+                        - region "Image Gallery" [ref=e453]:
+                          - group "1 of 1 slides" [ref=e455]:
+                            - button "Click to add an asset or drag and drop one in this area" [ref=e456] [cursor=pointer]:
+                              - img [ref=e457]
+                              - generic [ref=e459]: Click to add an asset or drag and drop one in this area
+                        - paragraph [ref=e460]: "Upload a clear, high-quality image in WEBP format. Maximum file size: 5 MB."
+                      - generic [ref=e463]:
+                        - generic [ref=e464]:
+                          - text: Cover Image
+                          - generic [ref=e465]: "*"
+                        - region "Cover Image" [ref=e468]:
+                          - group "1 of 1 slides" [ref=e470]:
+                            - button "Click to add an asset or drag and drop one in this area" [ref=e471] [cursor=pointer]:
+                              - img [ref=e472]
+                              - generic [ref=e474]: Click to add an asset or drag and drop one in this area
+                        - paragraph [ref=e475]: "Upload a clear, high-quality image in WEBP format. Maximum file size: 5 MB."
+                      - generic [ref=e478]:
+                        - generic [ref=e479]: Product Banner
+                        - region "Product Banner" [ref=e482]:
+                          - group "1 of 1 slides" [ref=e484]:
+                            - button "Click to add an asset or drag and drop one in this area" [ref=e485] [cursor=pointer]:
+                              - img [ref=e486]
+                              - generic [ref=e488]: Click to add an asset or drag and drop one in this area
+                        - paragraph [ref=e489]: "Upload a clear, high-quality image in WEBP format. Maximum file size: 5 MB."
+                    - generic [ref=e490]:
+                      - generic [ref=e492]:
+                        - generic [ref=e493]:
+                          - text: Show In Products
+                          - generic [ref=e494]: "*"
+                        - generic [ref=e495] [cursor=pointer]:
+                          - generic [ref=e497]: "False"
+                          - generic [ref=e499]: "True"
+                          - checkbox "Show In Products" [ref=e500]
+                      - generic [ref=e502]:
+                        - generic [ref=e503]:
+                          - text: Show In Try Us
+                          - generic [ref=e504]: "*"
+                        - generic [ref=e505] [cursor=pointer]:
+                          - generic [ref=e507]: "False"
+                          - generic [ref=e509]: "True"
+                          - checkbox "Show In Try Us" [ref=e510]
+                    - generic [ref=e511]:
+                      - generic [ref=e513]:
+                        - generic [ref=e515]:
+                          - generic [ref=e516]: Ingredients
+                          - generic [ref=e517]:
+                            - combobox "Ingredients" [ref=e519]
+                            - button [ref=e521]:
+                              - img [ref=e522]
+                        - generic:
+                          - generic [ref=e524]: Press spacebar to grab and re-order
+                          - generic:
+                            - list
+                      - generic [ref=e527]:
+                        - generic [ref=e529]:
+                          - generic [ref=e530]: Brand
+                          - generic [ref=e531]:
+                            - combobox "Brand" [ref=e533]
+                            - button [ref=e535]:
+                              - img [ref=e536]
+                        - generic:
+                          - generic [ref=e538]: Press spacebar to grab and re-order
+                          - generic:
+                            - list
+                    - generic [ref=e540]:
+                      - generic [ref=e542]:
+                        - generic [ref=e543]:
+                          - text: Active
+                          - generic [ref=e544]: "*"
+                        - generic [ref=e545] [cursor=pointer]:
+                          - generic [ref=e547]: "False"
+                          - generic [ref=e549]: "True"
+                          - checkbox "Active" [checked] [ref=e550]
+                      - generic [ref=e552]:
+                        - generic [ref=e553]:
+                          - text: Notes
+                          - generic [ref=e554]: "*"
+                        - generic [ref=e555] [cursor=pointer]:
+                          - generic [ref=e557]: "False"
+                          - generic [ref=e559]: "True"
+                          - checkbox "Notes" [ref=e560]
+                    - generic [ref=e563]:
+                      - generic [ref=e565]: Notes (0)
+                      - button "No entry yet. Click to add one." [ref=e566] [cursor=pointer]:
+                        - generic [ref=e567]:
+                          - img [ref=e569]
+                          - generic [ref=e572]: No entry yet. Click to add one.
+                    - generic [ref=e575]:
+                      - generic [ref=e577]: E-Commerce Links (0)
+                      - button "No entry yet. Click to add one." [ref=e578] [cursor=pointer]:
+                        - generic [ref=e579]:
+                          - img [ref=e581]
+                          - generic [ref=e584]: No entry yet. Click to add one.
+                    - generic [ref=e587]:
+                      - generic [ref=e589]: SEO Settings
+                      - button "No entry yet. Click to add one." [ref=e590] [cursor=pointer]:
+                        - generic [ref=e591]:
+                          - img [ref=e593]
+                          - generic [ref=e596]: No entry yet. Click to add one.
+                - complementary [ref=e599]:
+                  - heading "Entry" [level=2] [ref=e600]
+                  - generic [ref=e602]:
+                    - generic [ref=e603]:
+                      - button "Publish" [ref=e604] [cursor=pointer]:
+                        - generic [ref=e605]: Publish
+                      - button "More document actions" [disabled] [ref=e606]:
+                        - generic [ref=e607]:
+                          - img [ref=e608]
+                          - generic [ref=e610]: More document actions
+                    - button "Save" [ref=e611] [cursor=pointer]:
+                      - generic [ref=e612]: Save
+  - generic [ref=e613]:
+    - log
+    - status [ref=e614]: The schemas have been successfully loaded
+    - alert
+```

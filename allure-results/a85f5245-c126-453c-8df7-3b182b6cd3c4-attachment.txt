@@ -1,0 +1,4 @@
+Berhasil memilih dropdown
+Nama yang diisi: Citra Maharani
+Pengalaman yang diisi: Menang lomba fotografi landscape dan karyanya dipamerkan di galeri
+Form berhasil diisi!

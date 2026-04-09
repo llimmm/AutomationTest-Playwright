@@ -1,0 +1,13 @@
+🚀 Memulai automation dengan 15 test berbeda...
+
+
+=== TEST 1 ===
+Nama: Rizki Aditya
+Pengalaman: Menang lomba coding nasional dan mendapat kesempatan internship di startup unicorn
+✅ Dropdown berhasil dipilih
+✅ Nama berhasil diisi
+✅ Pengalaman berhasil diisi
+✅ Screenshot tersimpan: greatness-journey-test-1.png
+=== TEST 1 SELESAI ===
+
+⏳ Menunggu 30 detik sebelum test berikutnya...

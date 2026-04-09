@@ -1,0 +1,35 @@
+🚀 Memulai automation dengan 15 test berbeda...
+
+
+=== TEST 1 ===
+Nama: Rizki Aditya
+Pengalaman: Menang lomba coding nasional dan mendapat kesempatan internship di startup unicorn
+✅ Dropdown berhasil dipilih
+✅ Nama berhasil diisi
+✅ Pengalaman berhasil diisi
+✅ Screenshot tersimpan: greatness-journey-test-1.png
+=== TEST 1 SELESAI ===
+
+⏳ Menunggu 30 detik sebelum test berikutnya...
+
+=== TEST 2 ===
+Nama: Nadia Putri
+Pengalaman: Berhasil summit Gunung Rinjani sendirian setelah persiapan 6 bulan
+✅ Dropdown berhasil dipilih
+✅ Nama berhasil diisi
+✅ Pengalaman berhasil diisi
+✅ Screenshot tersimpan: greatness-journey-test-2.png
+=== TEST 2 SELESAI ===
+
+⏳ Menunggu 30 detik sebelum test berikutnya...
+
+=== TEST 3 ===
+Nama: Ardian Pratama
+Pengalaman: Mendapat ranking 1 di kelas selama 3 semester berturut-turut
+✅ Dropdown berhasil dipilih
+✅ Nama berhasil diisi
+✅ Pengalaman berhasil diisi
+✅ Screenshot tersimpan: greatness-journey-test-3.png
+=== TEST 3 SELESAI ===
+
+⏳ Menunggu 30 detik sebelum test berikutnya...

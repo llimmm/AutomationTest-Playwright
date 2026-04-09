@@ -1,0 +1,32 @@
+First selector failed, trying alternative selectors...
+New Entry clicked successfully with text selector
+Product category [IZZI] IZZI Body Mist selected successfully
+CK Editor selector text=Description >> .. >> .ck-editor__editable not found, trying next...
+CK Editor field Description filled successfully with selector: text=Description >> .. >> [contenteditable="true"]
+
+🔧 Testing SIMPLE TYPING SIMULATION in Description field...
+📋 Testing List:
+❌ Error clicking editor: locator.click: Timeout 1000ms exceeded.
+Call log:
+  - waiting for locator('text=Description').first().locator('..').locator('[contenteditable="true"]').first()
+
+📝 Trying alternative approach without clicking...
+🔘 Testing SIMPLE TYPING SIMULATION (Alternative)...
+📝 Typing: Inline Code
+📝 Typing: Bold
+📝 Typing: Italic
+📝 Typing: Underline
+📝 Typing: StrikeTrough
+📝 Typing: Link Izzi
+✅ SIMPLE TYPING SIMULATION completed (Alternative)!
+
+📋 Final Result in Description field:
+- Inline Code
+- Bold
+- Italic
+- Underline
+- StrikeTrough
+- Link Izzi
+CK Editor field filled and simple typing simulation tested successfully!
+✅ Basic form filled successfully! Test completed.
+Basic form filled successfully! Test completed.

@@ -1,0 +1,93 @@
+🚀 Memulai automation dengan 15 test berbeda...
+
+
+=== TEST 1 ===
+Nama: Rizki Aditya
+Pengalaman: Menang lomba coding nasional dan mendapat kesempatan internship di startup unicorn
+✅ Dropdown berhasil dipilih
+✅ Nama berhasil diisi
+✅ Pengalaman berhasil diisi
+✅ Screenshot tersimpan: greatness-journey-test-1.png
+✅ Form berhasil di-submit untuk test 1
+=== TEST 1 SELESAI ===
+
+⚡ Lanjut ke test berikutnya...
+
+=== TEST 2 ===
+Nama: Nadia Putri
+Pengalaman: Berhasil summit Gunung Rinjani sendirian setelah persiapan 6 bulan
+✅ Dropdown berhasil dipilih
+✅ Nama berhasil diisi
+✅ Pengalaman berhasil diisi
+✅ Screenshot tersimpan: greatness-journey-test-2.png
+✅ Form berhasil di-submit untuk test 2
+=== TEST 2 SELESAI ===
+
+⚡ Lanjut ke test berikutnya...
+
+=== TEST 3 ===
+Nama: Ardian Pratama
+Pengalaman: Mendapat ranking 1 di kelas selama 3 semester berturut-turut
+✅ Dropdown berhasil dipilih
+✅ Nama berhasil diisi
+✅ Pengalaman berhasil diisi
+✅ Screenshot tersimpan: greatness-journey-test-3.png
+✅ Form berhasil di-submit untuk test 3
+=== TEST 3 SELESAI ===
+
+⚡ Lanjut ke test berikutnya...
+
+=== TEST 4 ===
+Nama: Sari Dewi
+Pengalaman: Menang kompetisi debat bahasa Inggris tingkat provinsi
+✅ Dropdown berhasil dipilih
+✅ Nama berhasil diisi
+✅ Pengalaman berhasil diisi
+✅ Screenshot tersimpan: greatness-journey-test-4.png
+✅ Form berhasil di-submit untuk test 4
+=== TEST 4 SELESAI ===
+
+⚡ Lanjut ke test berikutnya...
+
+=== TEST 5 ===
+Nama: Fajar Nugroho
+Pengalaman: Berhasil membuat aplikasi mobile yang diunduh 10K+ pengguna
+✅ Dropdown berhasil dipilih
+✅ Nama berhasil diisi
+✅ Pengalaman berhasil diisi
+✅ Screenshot tersimpan: greatness-journey-test-5.png
+✅ Form berhasil di-submit untuk test 5
+=== TEST 5 SELESAI ===
+
+⚡ Lanjut ke test berikutnya...
+
+=== TEST 6 ===
+Nama: Lina Sari
+Pengalaman: Mendapat beasiswa penuh untuk kuliah di universitas ternama
+✅ Dropdown berhasil dipilih
+✅ Nama berhasil diisi
+✅ Pengalaman berhasil diisi
+✅ Screenshot tersimpan: greatness-journey-test-6.png
+✅ Form berhasil di-submit untuk test 6
+=== TEST 6 SELESAI ===
+
+⚡ Lanjut ke test berikutnya...
+
+=== TEST 7 ===
+Nama: Dimas Ramadhan
+Pengalaman: Menang lomba fotografi landscape dan karyanya dipamerkan di galeri
+✅ Dropdown berhasil dipilih
+✅ Nama berhasil diisi
+✅ Pengalaman berhasil diisi
+✅ Screenshot tersimpan: greatness-journey-test-7.png
+✅ Form berhasil di-submit untuk test 7
+=== TEST 7 SELESAI ===
+
+⚡ Lanjut ke test berikutnya...
+
+=== TEST 8 ===
+Nama: Maya Indira
+Pengalaman: Berhasil belajar 3 bahasa asing dalam 2 tahun
+✅ Dropdown berhasil dipilih
+✅ Nama berhasil diisi
+✅ Pengalaman berhasil diisi

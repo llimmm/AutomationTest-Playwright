@@ -1,0 +1,15 @@
+First selector failed, trying alternative selectors...
+New Entry clicked successfully with text selector
+Product category [IZZI] IZZI Body Mist selected successfully
+CK Editor selector text=Description >> .. >> .ck-editor__editable not found, trying next...
+CK Editor field Description filled successfully with selector: text=Description >> .. >> [contenteditable="true"]
+
+🔧 Testing CK Editor toolbar for Description...
+📋 Testing List:
+❌ Error testing CK Editor toolbar for Description: locator.waitFor: Timeout 3000ms exceeded.
+Call log:
+  - waiting for locator('text=Description').first().locator('..').locator('[contenteditable="true"]').first() to be visible
+
+
+CK Editor field filled and toolbar tested successfully!
+Basic form filled successfully! Test completed.

@@ -1,0 +1,2 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","26142","Complete product form filling workflow","chromium","Tue Oct 14 18:05:10 ICT 2025","passed","Tue Oct 14 18:05:37 ICT 2025","Strapi Product Form Automation","strapi-product-form.spec.js","",""

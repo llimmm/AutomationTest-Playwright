@@ -1,0 +1,47 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e2]:
+  - generic [ref=e3]:
+    - banner [ref=e4]:
+      - combobox "Select interface language" [ref=e6] [cursor=pointer]:
+        - generic [ref=e9]: English
+        - img [ref=e12]
+    - main [ref=e15]:
+      - generic [ref=e16]:
+        - generic [ref=e17]:
+          - img [ref=e18]
+          - heading "Welcome to Strapi!" [level=1] [ref=e20]
+          - generic [ref=e21]: Log in to your Strapi account
+          - alert [ref=e22]: Too many requests, please try again later.
+        - generic [ref=e24]:
+          - generic [ref=e25]:
+            - generic [ref=e26]:
+              - text: Email
+              - generic [ref=e27]: "*"
+            - textbox "Email" [ref=e29]:
+              - /placeholder: e.g. kai@doe.com
+              - text: benny@rectmedia.com
+          - generic [ref=e30]:
+            - generic [ref=e31]:
+              - text: Password
+              - generic [ref=e32]: "*"
+            - generic [ref=e33]:
+              - textbox "Password" [ref=e34]: Rectpass2025
+              - button "Show password" [ref=e36]:
+                - img [ref=e37]
+                - generic [ref=e39]: Show password
+          - generic [ref=e41]:
+            - checkbox "Remember me" [ref=e42]
+            - checkbox
+            - generic [ref=e44]: Remember me
+          - button "Login" [active] [ref=e45] [cursor=pointer]:
+            - generic [ref=e46]: Login
+      - link "Forgot your password?" [ref=e49] [cursor=pointer]:
+        - /url: /admin/auth/forgot-password
+        - generic [ref=e50]: Forgot your password?
+  - generic [ref=e51]:
+    - log
+    - status
+    - alert
+```

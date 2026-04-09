@@ -1,0 +1,11 @@
+🔍 Mengecek semua option dropdown...
+
+📋 DAFTAR SEMUA OPTION DROPDOWN:
+1. Value: "" - Text: "-- Select Event --"
+2. Value: "11" - Text: "De Journey Of Rockin Trip - Salatiga"
+3. Value: "9" - Text: "De Journey Of Rockin Trip - Tegal"
+4. Value: "6" - Text: "De Journey Of Rockin Trip - Kebumen"
+5. Value: "4" - Text: "De Journey Of Rockin Trip - Blora"
+6. Value: "3" - Text: "De Journey Of Rockin Trip - Jogja"
+
+✅ Screenshot tersimpan: dropdown-options.png

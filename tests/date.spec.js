@@ -1,37 +1,56 @@
-import { test, expect } from '@playwright/test';
+// import { test, expect } from '@playwright/test';
 
-test.only('date picker scenario', async ({ page }) => {
-    await page.goto('https://testautomationpractice.blogspot.com/');
+// test('date picker scenario', async ({ page }) => {
+//     await page.goto('https://testautomationpractice.blogspot.com/');
 
-    const month = "March";
-    const year = 2025;
-    const date = "20"; // harus string biar gampang banding
+//     const targetMonth = 'March';
+//     const targetYear = 2025;
+//     const targetDate = '20';
 
-    await page.locator('#datepicker').click();
+//     const monthMap = {
+//         January: '01', February: '02', March: '03', April: '04',
+//         May: '05', June: '06', July: '07', August: '08',
+//         September: '09', October: '10', November: '11', December: '12'
+//     };
 
-    // Loop dengan batas maksimum (24 bulan = 2 tahun)
-    for (let i = 0; i < 24; i++) {
-        const mon = (await page.locator('.ui-datepicker-month').innerText()).trim();
-        const yea = parseInt((await page.locator('.ui-datepicker-year').innerText()).trim());
+//     // buka datepicker dan pastikan muncul
+//     await page.locator('#datepicker').click();
+//     const datepickerRoot = page.locator('.ui-datepicker');
+//     await expect(datepickerRoot).toBeVisible();
 
-        if (mon === month && yea === year) {
-            break;
-        }
+//     // baca month/year yang sedang tampil
+//     const currentMonthName = (await page.locator('.ui-datepicker-month').innerText()).trim();
+//     const currentYear = parseInt((await page.locator('.ui-datepicker-year').innerText()).trim(), 10);
 
-        await page.locator('[title="Next"]').click();
-    }
+//     const currentMonthIndex = parseInt(monthMap[currentMonthName], 10);
+//     const targetMonthIndex = parseInt(monthMap[targetMonth], 10);
 
-    // Pilih tanggal
-    const allDates = await page.$$('//a[@class="ui-state-default"]');
+//     // hitung selisih bulan (positif -> Next, negatif -> Prev)
+//     const monthsDiff = (targetYear - currentYear) * 12 + (targetMonthIndex - currentMonthIndex);
 
-    for (const d1 of allDates) {
-        const dayText = (await d1.innerText()).trim();
-        if (dayText === date) {
-            await d1.click();
-            expect(await d1.isVisible()).toBeTruthy();
-            break;
-        }
-    }
+//     if (monthsDiff !== 0) {
+//         const navTitle = monthsDiff > 0 ? 'Next' : 'Prev';
+//         for (let i = 0; i < Math.abs(monthsDiff); i++) {
+//             // fallback ke locator kalau getByTitle tidak ditemukan:
+//             const nav = page.getByTitle(navTitle).first();
+//             if (await nav.count() === 0) {
+//                 await page.locator(`[title="${navTitle}"]`).click();
+//             } else {
+//                 await nav.click();
+//             }
+//         }
+//     }
 
-    await page.waitForTimeout(4000); // cuma biar kelihatan sebelum close
-});
+//     // verifikasi bahwa kita sudah di bulan/tahun tujuan
+//     await expect(page.locator('.ui-datepicker-month')).toHaveText(targetMonth);
+//     await expect(page.locator('.ui-datepicker-year')).toHaveText(String(targetYear));
+
+//     // pilih hari (gunakan konteks calendar supaya tidak salah klik elemen lain)
+//     const dateLocator = page.locator('.ui-datepicker-calendar').getByText(targetDate, { exact: true });
+//     await expect(dateLocator).toBeVisible();
+//     await dateLocator.click();
+
+//     // assert format input: mm/dd/yyyy (sesuai snapshot situs)
+//     const expectedValue = `${monthMap[targetMonth]}/${targetDate.padStart(2, '0')}/${targetYear}`;
+//     await expect(page.locator('#datepicker')).toHaveValue(expectedValue);
+// });

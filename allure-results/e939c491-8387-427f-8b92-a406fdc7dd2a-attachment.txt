@@ -1,0 +1,4 @@
+Berhasil memilih dropdown
+Nama yang diisi: Citra Maharani
+Pengalaman yang diisi: Berhasil summit Gunung Rinjani sendirian setelah persiapan 6 bulan
+Form berhasil diisi!

@@ -1,0 +1,480 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e2]:
+  - generic [ref=e3]:
+    - link "Skip to content" [ref=e4] [cursor=pointer]:
+      - /url: "#main-content"
+    - generic [ref=e5]:
+      - navigation [ref=e6]:
+        - generic [ref=e8]:
+          - img "Application logo" [ref=e9]
+          - generic [ref=e10]: Strapi DashboardWorkplace
+        - separator [ref=e11]
+        - list [ref=e12]:
+          - listitem [ref=e13]:
+            - link "Home" [ref=e15] [cursor=pointer]:
+              - /url: /admin
+              - img [ref=e16]
+              - generic [ref=e18]: Home
+          - listitem [ref=e19]:
+            - link "Content Manager" [ref=e21] [cursor=pointer]:
+              - /url: /admin/content-manager
+              - img [ref=e22]
+              - generic [ref=e24]: Content Manager
+          - listitem [ref=e25]:
+            - link "Media Library" [ref=e27] [cursor=pointer]:
+              - /url: /admin/plugins/upload
+              - img [ref=e28]
+              - generic [ref=e30]: Media Library
+          - listitem [ref=e31]:
+            - link "Content-Type Builder" [ref=e33] [cursor=pointer]:
+              - /url: /admin/plugins/content-type-builder
+              - img [ref=e34]
+              - generic [ref=e36]: Content-Type Builder
+          - listitem [ref=e37]:
+            - link "SEO" [ref=e39] [cursor=pointer]:
+              - /url: /admin/seo
+              - img [ref=e40]
+              - generic [ref=e42]: SEO
+          - listitem [ref=e43]:
+            - link "Marketplace" [ref=e45] [cursor=pointer]:
+              - /url: /admin/marketplace
+              - img [ref=e46]
+              - generic [ref=e48]: Marketplace
+          - listitem [ref=e49]:
+            - link "Settings" [ref=e51] [cursor=pointer]:
+              - /url: /admin/settings
+              - img [ref=e52]
+              - generic [ref=e54]: Settings
+              - generic "1" [ref=e55]:
+                - generic [ref=e56]: "1"
+        - button "R Rectmedia" [ref=e58] [cursor=pointer]:
+          - generic [ref=e59]:
+            - generic [ref=e61]: R
+            - generic [ref=e62]: Rectmedia
+      - generic [ref=e64]:
+        - navigation "Content Manager" [ref=e65]:
+          - heading "Content Manager" [level=2] [ref=e67]
+          - separator [ref=e68]
+          - generic [ref=e70]:
+            - img [ref=e71]
+            - textbox "Search" [ref=e73]:
+              - /placeholder: Search for a content type
+            - img [ref=e75] [cursor=pointer]
+          - list [ref=e78]:
+            - listitem [ref=e79]:
+              - generic [ref=e80]:
+                - generic [ref=e84]: Collection Types
+                - list [ref=e85]:
+                  - listitem [ref=e86]:
+                    - link "Answer" [ref=e87] [cursor=pointer]:
+                      - /url: /admin/content-manager/collection-types/api::answer.answer?page=1&pageSize=10&sort=code%3AASC
+                      - generic [ref=e90]: Answer
+                  - listitem [ref=e91]:
+                    - link "Article" [ref=e92] [cursor=pointer]:
+                      - /url: /admin/content-manager/collection-types/api::article.article?page=1&pageSize=10&sort=title%3AASC
+                      - generic [ref=e95]: Article
+                  - listitem [ref=e96]:
+                    - link "Article Category" [ref=e97] [cursor=pointer]:
+                      - /url: /admin/content-manager/collection-types/api::article-category.article-category?page=1&pageSize=10&sort=name%3AASC
+                      - generic [ref=e100]: Article Category
+                  - listitem [ref=e101]:
+                    - link "Brand" [ref=e102] [cursor=pointer]:
+                      - /url: /admin/content-manager/collection-types/api::brand.brand?page=1&pageSize=10&sort=name%3AASC
+                      - generic [ref=e105]: Brand
+                  - listitem [ref=e106]:
+                    - link "Email Template" [ref=e107] [cursor=pointer]:
+                      - /url: /admin/content-manager/collection-types/api::email-template.email-template?page=1&pageSize=10&sort=name%3AASC
+                      - generic [ref=e110]: Email Template
+                  - listitem [ref=e111]:
+                    - link "FAQ" [ref=e112] [cursor=pointer]:
+                      - /url: /admin/content-manager/collection-types/api::faq.faq?page=1&pageSize=10&sort=order%3AASC
+                      - generic [ref=e115]: FAQ
+                  - listitem [ref=e116]:
+                    - link "FAQ Category" [ref=e117] [cursor=pointer]:
+                      - /url: /admin/content-manager/collection-types/api::faq-category.faq-category?page=1&pageSize=10&sort=name%3AASC
+                      - generic [ref=e120]: FAQ Category
+                  - listitem [ref=e121]:
+                    - link "Find Us" [ref=e122] [cursor=pointer]:
+                      - /url: /admin/content-manager/collection-types/api::find-us.find-us?page=1&pageSize=10&sort=title%3AASC
+                      - generic [ref=e125]: Find Us
+                  - listitem [ref=e126]:
+                    - link "Gallery" [ref=e127] [cursor=pointer]:
+                      - /url: /admin/content-manager/collection-types/api::gallery.gallery?page=1&pageSize=10&sort=title%3AASC
+                      - generic [ref=e130]: Gallery
+                  - listitem [ref=e131]:
+                    - link "Ingredient" [ref=e132] [cursor=pointer]:
+                      - /url: /admin/content-manager/collection-types/api::ingredient.ingredient?page=1&pageSize=10&sort=name%3AASC
+                      - generic [ref=e135]: Ingredient
+                  - listitem [ref=e136]:
+                    - link "Ingredient Footer" [ref=e137] [cursor=pointer]:
+                      - /url: /admin/content-manager/collection-types/api::ingredient-footer.ingredient-footer?page=1&pageSize=10&sort=title%3AASC
+                      - generic [ref=e140]: Ingredient Footer
+                  - listitem [ref=e141]:
+                    - link "Menu Item" [ref=e142] [cursor=pointer]:
+                      - /url: /admin/content-manager/collection-types/api::menu-item.menu-item?page=1&pageSize=10&sort=label%3AASC
+                      - generic [ref=e145]: Menu Item
+                  - listitem [ref=e146]:
+                    - link "OTP" [ref=e147] [cursor=pointer]:
+                      - /url: /admin/content-manager/collection-types/api::otp.otp?page=1&pageSize=10&sort=whatsapp_number%3AASC
+                      - generic [ref=e150]: OTP
+                  - listitem [ref=e151]:
+                    - link "Product" [active] [ref=e152] [cursor=pointer]:
+                      - /url: /admin/content-manager/collection-types/api::product.product?page=1&pageSize=10&sort=name%3AASC
+                      - generic [ref=e155]: Product
+                  - listitem [ref=e156]:
+                    - link "Product Category" [ref=e157] [cursor=pointer]:
+                      - /url: /admin/content-manager/collection-types/api::product-category.product-category?page=1&pageSize=10&sort=name%3AASC
+                      - generic [ref=e160]: Product Category
+                  - listitem [ref=e161]:
+                    - link "Product Group" [ref=e162] [cursor=pointer]:
+                      - /url: /admin/content-manager/collection-types/api::product-group.product-group?page=1&pageSize=10&sort=name%3AASC
+                      - generic [ref=e165]: Product Group
+                  - listitem [ref=e166]:
+                    - link "Product Recommendation" [ref=e167] [cursor=pointer]:
+                      - /url: /admin/content-manager/collection-types/api::product-recommendation.product-recommendation?page=1&pageSize=10&sort=title%3AASC
+                      - generic [ref=e170]: Product Recommendation
+                  - listitem [ref=e171]:
+                    - link "Product Review" [ref=e172] [cursor=pointer]:
+                      - /url: /admin/content-manager/collection-types/api::product-review.product-review?page=1&pageSize=10&sort=username%3AASC
+                      - generic [ref=e175]: Product Review
+                  - listitem [ref=e176]:
+                    - link "Profile" [ref=e177] [cursor=pointer]:
+                      - /url: /admin/content-manager/collection-types/api::profile.profile?page=1&pageSize=10&sort=title%3AASC
+                      - generic [ref=e180]: Profile
+                  - listitem [ref=e181]:
+                    - link "Question" [ref=e182] [cursor=pointer]:
+                      - /url: /admin/content-manager/collection-types/api::question.question?page=1&pageSize=10&sort=order%3AASC
+                      - generic [ref=e185]: Question
+                  - listitem [ref=e186]:
+                    - link "Questionnaire" [ref=e187] [cursor=pointer]:
+                      - /url: /admin/content-manager/collection-types/api::questionnaire.questionnaire?page=1&pageSize=10&sort=title%3AASC
+                      - generic [ref=e190]: Questionnaire
+                  - listitem [ref=e191]:
+                    - link "SEO Page" [ref=e192] [cursor=pointer]:
+                      - /url: /admin/content-manager/collection-types/api::seo-page.seo-page?page=1&pageSize=10&sort=name%3AASC
+                      - generic [ref=e195]: SEO Page
+                  - listitem [ref=e196]:
+                    - link "Slider" [ref=e197] [cursor=pointer]:
+                      - /url: /admin/content-manager/collection-types/api::slider.slider?page=1&pageSize=10&sort=title%3AASC
+                      - generic [ref=e200]: Slider
+                  - listitem [ref=e201]:
+                    - link "Social Platform" [ref=e202] [cursor=pointer]:
+                      - /url: /admin/content-manager/collection-types/api::social-platform.social-platform?page=1&pageSize=10&sort=name%3AASC
+                      - generic [ref=e205]: Social Platform
+                  - listitem [ref=e206]:
+                    - link "Tiktok" [ref=e207] [cursor=pointer]:
+                      - /url: /admin/content-manager/collection-types/api::tiktok.tiktok?page=1&pageSize=10&sort=title%3AASC
+                      - generic [ref=e210]: Tiktok
+                  - listitem [ref=e211]:
+                    - link "Try Us" [ref=e212] [cursor=pointer]:
+                      - /url: /admin/content-manager/collection-types/api::try-us.try-us?page=1&pageSize=10&sort=full_name%3AASC
+                      - generic [ref=e215]: Try Us
+                  - listitem [ref=e216]:
+                    - link "User" [ref=e217] [cursor=pointer]:
+                      - /url: /admin/content-manager/collection-types/plugin::users-permissions.user?page=1&pageSize=10&sort=name%3AASC
+                      - generic [ref=e220]: User
+                  - listitem [ref=e221]:
+                    - link "Zodiac" [ref=e222] [cursor=pointer]:
+                      - /url: /admin/content-manager/collection-types/api::zodiac.zodiac?page=1&pageSize=10&sort=name%3AASC
+                      - generic [ref=e225]: Zodiac
+                  - listitem [ref=e226]:
+                    - link "Zodiac Category" [ref=e227] [cursor=pointer]:
+                      - /url: /admin/content-manager/collection-types/api::zodiac-category.zodiac-category?page=1&pageSize=10&sort=name%3AASC
+                      - generic [ref=e230]: Zodiac Category
+            - listitem [ref=e231]:
+              - generic [ref=e232]:
+                - generic [ref=e236]: Single Types
+                - list
+        - main [ref=e238]:
+          - generic [ref=e241]:
+            - generic [ref=e242]:
+              - link "Back" [ref=e244] [cursor=pointer]:
+                - /url: /admin/content-manager/collection-types/api::answer.answer?page=1&pageSize=10&sort=code:ASC
+                - img [ref=e245]
+                - generic [ref=e247]: Back
+              - generic [ref=e248]:
+                - heading "Product" [level=1] [ref=e249]
+                - text: 39 entries found
+            - link "Create new entry" [ref=e252] [cursor=pointer]:
+              - /url: /admin/content-manager/collection-types/api::product.product/create
+              - img [ref=e254]
+              - generic [ref=e256]: Create new entry
+          - generic [ref=e257]:
+            - generic [ref=e258]:
+              - button "Search" [ref=e259] [cursor=pointer]:
+                - img [ref=e260]
+                - generic [ref=e262]: Search
+              - button "Filters" [ref=e263] [cursor=pointer]:
+                - img [ref=e265]
+                - generic [ref=e267]: Filters
+            - button "View settings" [ref=e269] [cursor=pointer]:
+              - img [ref=e270]
+              - generic [ref=e272]: View settings
+          - generic [ref=e274]:
+            - grid [ref=e278]:
+              - rowgroup [ref=e279]:
+                - row "Select all entries name Sort on name Product Category Show In Products Show In Try Us brand status" [ref=e280]:
+                  - gridcell "Select all entries" [ref=e281]:
+                    - checkbox "Select all entries" [ref=e283]
+                  - gridcell "name Sort on name" [ref=e285]:
+                    - generic [ref=e286]:
+                      - generic [ref=e287]: name
+                      - button "Sort on name" [ref=e288] [cursor=pointer]:
+                        - img [ref=e289]
+                        - generic [ref=e291]: Sort on name
+                  - gridcell "Product Category" [ref=e292]:
+                    - button "Product Category" [ref=e294]
+                  - gridcell "Show In Products" [ref=e295]:
+                    - button "Show In Products" [ref=e297]
+                  - gridcell "Show In Try Us" [ref=e298]:
+                    - button "Show In Try Us" [ref=e300]
+                  - gridcell "brand" [ref=e301]:
+                    - button "brand" [ref=e303]
+                  - gridcell "status" [ref=e304]:
+                    - generic [ref=e306]: status
+              - rowgroup [ref=e307]:
+                - row "Select 201 Fine Fragrance Mist Hijab Scent Graceful Night [IZZI] IZZI Fine Fragrance Mist true false IZZI published Row actions" [ref=e308] [cursor=pointer]:
+                  - gridcell "Select 201" [ref=e309]:
+                    - checkbox "Select 201" [ref=e310]
+                  - gridcell "Fine Fragrance Mist Hijab Scent Graceful Night" [ref=e312]:
+                    - generic [ref=e313]: Fine Fragrance Mist Hijab Scent Graceful Night
+                  - gridcell "[IZZI] IZZI Fine Fragrance Mist" [ref=e314]:
+                    - generic [ref=e315]: "[IZZI] IZZI Fine Fragrance Mist"
+                  - gridcell "true" [ref=e316]:
+                    - generic [ref=e317]: "true"
+                  - gridcell "false" [ref=e318]:
+                    - generic [ref=e319]: "false"
+                  - gridcell "IZZI" [ref=e320]:
+                    - generic [ref=e321]: IZZI
+                  - gridcell "published" [ref=e322]:
+                    - status "published" [ref=e323]: Published
+                  - gridcell "Row actions" [ref=e324]:
+                    - button "Row actions" [ref=e325]:
+                      - generic [ref=e326]:
+                        - img [ref=e327]
+                        - generic [ref=e329]: Row actions
+                - row "Select 149 Body Mist True Love [IZZI] IZZI Body Mist true false IZZI published Row actions" [ref=e330] [cursor=pointer]:
+                  - gridcell "Select 149" [ref=e331]:
+                    - checkbox "Select 149" [ref=e332]
+                  - gridcell "Body Mist True Love" [ref=e334]:
+                    - generic [ref=e335]: Body Mist True Love
+                  - gridcell "[IZZI] IZZI Body Mist" [ref=e336]:
+                    - generic [ref=e337]: "[IZZI] IZZI Body Mist"
+                  - gridcell "true" [ref=e338]:
+                    - generic [ref=e339]: "true"
+                  - gridcell "false" [ref=e340]:
+                    - generic [ref=e341]: "false"
+                  - gridcell "IZZI" [ref=e342]:
+                    - generic [ref=e343]: IZZI
+                  - gridcell "published" [ref=e344]:
+                    - status "published" [ref=e345]: Published
+                  - gridcell "Row actions" [ref=e346]:
+                    - button "Row actions" [ref=e347]:
+                      - generic [ref=e348]:
+                        - img [ref=e349]
+                        - generic [ref=e351]: Row actions
+                - row "Select 18 Body Scrub 3X Whitening Extracts - Clear White [Sumber Ayu] Lulur Mandi false false Sumber Ayu published Row actions" [ref=e352] [cursor=pointer]:
+                  - gridcell "Select 18" [ref=e353]:
+                    - checkbox "Select 18" [ref=e354]
+                  - gridcell "Body Scrub 3X Whitening Extracts - Clear White" [ref=e356]:
+                    - generic [ref=e357]: Body Scrub 3X Whitening Extracts - Clear White
+                  - gridcell "[Sumber Ayu] Lulur Mandi" [ref=e358]:
+                    - generic [ref=e359]: "[Sumber Ayu] Lulur Mandi"
+                  - gridcell "false" [ref=e360]:
+                    - generic [ref=e361]: "false"
+                  - gridcell "false" [ref=e362]:
+                    - generic [ref=e363]: "false"
+                  - gridcell "Sumber Ayu" [ref=e364]:
+                    - generic [ref=e365]: Sumber Ayu
+                  - gridcell "published" [ref=e366]:
+                    - status "published" [ref=e367]: Published
+                  - gridcell "Row actions" [ref=e368]:
+                    - button "Row actions" [ref=e369]:
+                      - generic [ref=e370]:
+                        - img [ref=e371]
+                        - generic [ref=e373]: Row actions
+                - row "Select 12 Body Scrub 3X Whitening Extracts - Pearly White [Sumber Ayu] Lulur Mandi false false Sumber Ayu published Row actions" [ref=e374] [cursor=pointer]:
+                  - gridcell "Select 12" [ref=e375]:
+                    - checkbox "Select 12" [ref=e376]
+                  - gridcell "Body Scrub 3X Whitening Extracts - Pearly White" [ref=e378]:
+                    - generic [ref=e379]: Body Scrub 3X Whitening Extracts - Pearly White
+                  - gridcell "[Sumber Ayu] Lulur Mandi" [ref=e380]:
+                    - generic [ref=e381]: "[Sumber Ayu] Lulur Mandi"
+                  - gridcell "false" [ref=e382]:
+                    - generic [ref=e383]: "false"
+                  - gridcell "false" [ref=e384]:
+                    - generic [ref=e385]: "false"
+                  - gridcell "Sumber Ayu" [ref=e386]:
+                    - generic [ref=e387]: Sumber Ayu
+                  - gridcell "published" [ref=e388]:
+                    - status "published" [ref=e389]: Published
+                  - gridcell "Row actions" [ref=e390]:
+                    - button "Row actions" [ref=e391]:
+                      - generic [ref=e392]:
+                        - img [ref=e393]
+                        - generic [ref=e395]: Row actions
+                - row "Select 16 Body Scrub Triple Whitening Extract - Pearly White [Sumber Ayu] Lulur Mandi false false Sumber Ayu published Row actions" [ref=e396] [cursor=pointer]:
+                  - gridcell "Select 16" [ref=e397]:
+                    - checkbox "Select 16" [ref=e398]
+                  - gridcell "Body Scrub Triple Whitening Extract - Pearly White" [ref=e400]:
+                    - generic [ref=e401]: Body Scrub Triple Whitening Extract - Pearly White
+                  - gridcell "[Sumber Ayu] Lulur Mandi" [ref=e402]:
+                    - generic [ref=e403]: "[Sumber Ayu] Lulur Mandi"
+                  - gridcell "false" [ref=e404]:
+                    - generic [ref=e405]: "false"
+                  - gridcell "false" [ref=e406]:
+                    - generic [ref=e407]: "false"
+                  - gridcell "Sumber Ayu" [ref=e408]:
+                    - generic [ref=e409]: Sumber Ayu
+                  - gridcell "published" [ref=e410]:
+                    - status "published" [ref=e411]: Published
+                  - gridcell "Row actions" [ref=e412]:
+                    - button "Row actions" [ref=e413]:
+                      - generic [ref=e414]:
+                        - img [ref=e415]
+                        - generic [ref=e417]: Row actions
+                - row "Select 14 Body Scrub Triple Whitening Extract - Clear White [Sumber Ayu] Lulur Mandi false false Sumber Ayu published Row actions" [ref=e418] [cursor=pointer]:
+                  - gridcell "Select 14" [ref=e419]:
+                    - checkbox "Select 14" [ref=e420]
+                  - gridcell "Body Scrub Triple Whitening Extract - Clear White" [ref=e422]:
+                    - generic [ref=e423]: Body Scrub Triple Whitening Extract - Clear White
+                  - gridcell "[Sumber Ayu] Lulur Mandi" [ref=e424]:
+                    - generic [ref=e425]: "[Sumber Ayu] Lulur Mandi"
+                  - gridcell "false" [ref=e426]:
+                    - generic [ref=e427]: "false"
+                  - gridcell "false" [ref=e428]:
+                    - generic [ref=e429]: "false"
+                  - gridcell "Sumber Ayu" [ref=e430]:
+                    - generic [ref=e431]: Sumber Ayu
+                  - gridcell "published" [ref=e432]:
+                    - status "published" [ref=e433]: Published
+                  - gridcell "Row actions" [ref=e434]:
+                    - button "Row actions" [ref=e435]:
+                      - generic [ref=e436]:
+                        - img [ref=e437]
+                        - generic [ref=e439]: Row actions
+                - row "Select 49 Clear White dengan Triple Whitening Extracts [Sumber Ayu] Triple Whitening true false Sumber Ayu published Row actions" [ref=e440] [cursor=pointer]:
+                  - gridcell "Select 49" [ref=e441]:
+                    - checkbox "Select 49" [ref=e442]
+                  - gridcell "Clear White dengan Triple Whitening Extracts" [ref=e444]:
+                    - generic [ref=e445]: Clear White dengan Triple Whitening Extracts
+                  - gridcell "[Sumber Ayu] Triple Whitening" [ref=e446]:
+                    - generic [ref=e447]: "[Sumber Ayu] Triple Whitening"
+                  - gridcell "true" [ref=e448]:
+                    - generic [ref=e449]: "true"
+                  - gridcell "false" [ref=e450]:
+                    - generic [ref=e451]: "false"
+                  - gridcell "Sumber Ayu" [ref=e452]:
+                    - generic [ref=e453]: Sumber Ayu
+                  - gridcell "published" [ref=e454]:
+                    - status "published" [ref=e455]: Published
+                  - gridcell "Row actions" [ref=e456]:
+                    - button "Row actions" [ref=e457]:
+                      - generic [ref=e458]:
+                        - img [ref=e459]
+                        - generic [ref=e461]: Row actions
+                - row "Select 51 Cream Wash dengan Whitening Extract [Sumber Ayu] Triple Whitening false false Sumber Ayu published Row actions" [ref=e462] [cursor=pointer]:
+                  - gridcell "Select 51" [ref=e463]:
+                    - checkbox "Select 51" [ref=e464]
+                  - gridcell "Cream Wash dengan Whitening Extract" [ref=e466]:
+                    - generic [ref=e467]: Cream Wash dengan Whitening Extract
+                  - gridcell "[Sumber Ayu] Triple Whitening" [ref=e468]:
+                    - generic [ref=e469]: "[Sumber Ayu] Triple Whitening"
+                  - gridcell "false" [ref=e470]:
+                    - generic [ref=e471]: "false"
+                  - gridcell "false" [ref=e472]:
+                    - generic [ref=e473]: "false"
+                  - gridcell "Sumber Ayu" [ref=e474]:
+                    - generic [ref=e475]: Sumber Ayu
+                  - gridcell "published" [ref=e476]:
+                    - status "published" [ref=e477]: Published
+                  - gridcell "Row actions" [ref=e478]:
+                    - button "Row actions" [ref=e479]:
+                      - generic [ref=e480]:
+                        - img [ref=e481]
+                        - generic [ref=e483]: Row actions
+                - row "Select 55 Feminine Whitening Cream Triple Whitening [Sumber Ayu] Whitening Cream false false Sumber Ayu published Row actions" [ref=e484] [cursor=pointer]:
+                  - gridcell "Select 55" [ref=e485]:
+                    - checkbox "Select 55" [ref=e486]
+                  - gridcell "Feminine Whitening Cream Triple Whitening" [ref=e488]:
+                    - generic [ref=e489]: Feminine Whitening Cream Triple Whitening
+                  - gridcell "[Sumber Ayu] Whitening Cream" [ref=e490]:
+                    - generic [ref=e491]: "[Sumber Ayu] Whitening Cream"
+                  - gridcell "false" [ref=e492]:
+                    - generic [ref=e493]: "false"
+                  - gridcell "false" [ref=e494]:
+                    - generic [ref=e495]: "false"
+                  - gridcell "Sumber Ayu" [ref=e496]:
+                    - generic [ref=e497]: Sumber Ayu
+                  - gridcell "published" [ref=e498]:
+                    - status "published" [ref=e499]: Published
+                  - gridcell "Row actions" [ref=e500]:
+                    - button "Row actions" [ref=e501]:
+                      - generic [ref=e502]:
+                        - img [ref=e503]
+                        - generic [ref=e505]: Row actions
+                - row "Select 153 Fine Fragrance Mist Heart Beats [IZZI] IZZI Fine Fragrance Mist true false IZZI published Row actions" [ref=e506] [cursor=pointer]:
+                  - gridcell "Select 153" [ref=e507]:
+                    - checkbox "Select 153" [ref=e508]
+                  - gridcell "Fine Fragrance Mist Heart Beats" [ref=e510]:
+                    - generic [ref=e511]: Fine Fragrance Mist Heart Beats
+                  - gridcell "[IZZI] IZZI Fine Fragrance Mist" [ref=e512]:
+                    - generic [ref=e513]: "[IZZI] IZZI Fine Fragrance Mist"
+                  - gridcell "true" [ref=e514]:
+                    - generic [ref=e515]: "true"
+                  - gridcell "false" [ref=e516]:
+                    - generic [ref=e517]: "false"
+                  - gridcell "IZZI" [ref=e518]:
+                    - generic [ref=e519]: IZZI
+                  - gridcell "published" [ref=e520]:
+                    - status "published" [ref=e521]: Published
+                  - gridcell "Row actions" [ref=e522]:
+                    - button "Row actions" [ref=e523]:
+                      - generic [ref=e524]:
+                        - img [ref=e525]
+                        - generic [ref=e527]: Row actions
+            - generic [ref=e528]:
+              - generic [ref=e529]:
+                - combobox "Entries per page" [ref=e530] [cursor=pointer]:
+                  - generic [ref=e533]: "10"
+                  - img [ref=e536]
+                - generic [ref=e538]: Entries per page
+              - navigation "Pagination" [ref=e539]:
+                - list [ref=e540]:
+                  - listitem [ref=e541]:
+                    - link "Go to previous page" [disabled]:
+                      - /url: /admin/content-manager/collection-types/api::product.product?pageSize=10&page=0&sort=name%3AASC
+                      - generic: Go to previous page
+                      - img
+                  - listitem [ref=e542]:
+                    - link "Go to page 1" [ref=e543] [cursor=pointer]:
+                      - /url: /admin/content-manager/collection-types/api::product.product?pageSize=10&page=1&sort=name%3AASC
+                      - generic [ref=e544]: Go to page 1
+                      - generic [ref=e545]: "1"
+                  - listitem [ref=e546]:
+                    - link "Go to page 2" [ref=e547] [cursor=pointer]:
+                      - /url: /admin/content-manager/collection-types/api::product.product?pageSize=10&page=2&sort=name%3AASC
+                      - generic [ref=e548]: Go to page 2
+                      - generic [ref=e549]: "2"
+                  - listitem [ref=e550]:
+                    - link "Go to page 3" [ref=e551] [cursor=pointer]:
+                      - /url: /admin/content-manager/collection-types/api::product.product?pageSize=10&page=3&sort=name%3AASC
+                      - generic [ref=e552]: Go to page 3
+                      - generic [ref=e553]: "3"
+                  - listitem [ref=e554]:
+                    - link "Go to page 4" [ref=e555] [cursor=pointer]:
+                      - /url: /admin/content-manager/collection-types/api::product.product?pageSize=10&page=4&sort=name%3AASC
+                      - generic [ref=e556]: Go to page 4
+                      - generic [ref=e557]: "4"
+                  - listitem [ref=e558]:
+                    - link "Go to next page" [ref=e559] [cursor=pointer]:
+                      - /url: /admin/content-manager/collection-types/api::product.product?pageSize=10&page=2&sort=name%3AASC
+                      - generic [ref=e560]: Go to next page
+                      - img [ref=e561]
+  - generic [ref=e563]:
+    - log
+    - status [ref=e564]: The schemas have been successfully loaded
+    - alert
+```
